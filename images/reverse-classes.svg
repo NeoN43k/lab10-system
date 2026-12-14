@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1000" viewBox="0 0 1360 1000" role="img">
+<title>Диаграмма классов из кода</title>
+<style>
+text { font-family: Arial, sans-serif; fill: #182a39; }
+.title { font-size: 32px; font-weight: bold; }
+.subtitle { font-size: 16px; fill: #465c6a; }
+.name { font-size: 16px; font-weight: bold; }
+.member { font-size: 13px; }
+.card { font-size: 12px; paint-order: stroke; stroke: #f7fafc; stroke-width: 4px; }
+.box { fill: #fff; stroke: #284252; stroke-width: 1.5; }
+.head { fill: #e1edf2; }
+.edge { fill: none; stroke: #284252; stroke-width: 1.4; }
+.separator { fill: none; stroke: #77929e; stroke-width: 1; }
+</style>
+<defs>
+<marker id="inherit" markerWidth="15" markerHeight="14" refX="14" refY="7"
+ orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L14 7 L1 13 Z" fill="white" stroke="#284252"/></marker>
+<marker id="associate" markerWidth="10" markerHeight="10" refX="9" refY="5"
+ orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#284252"/></marker>
+<marker id="composition" markerWidth="16" markerHeight="12" refX="0" refY="6"
+ orient="auto" markerUnits="userSpaceOnUse"><path d="M0 6 L8 1 L16 6 L8 11 Z" fill="#284252"/></marker>
+<marker id="aggregate-target" markerWidth="16" markerHeight="12" refX="16" refY="6"
+ orient="auto" markerUnits="userSpaceOnUse"><path d="M0 6 L8 1 L16 6 L8 11 Z" fill="white" stroke="#284252"/></marker>
+<marker id="aggregation" markerWidth="16" markerHeight="12" refX="0" refY="6"
+ orient="auto" markerUnits="userSpaceOnUse"><path d="M0 6 L8 1 L16 6 L8 11 Z" fill="white" stroke="#284252"/></marker>
+</defs>
+<rect width="1360" height="1000" fill="#f7fafc"/>
+<path d="M45 96 H1310" stroke="#bad0d9"/>
+<text x="45" y="53" class="title" text-anchor="start">Диаграмма классов из кода</text>
+<text x="45" y="81" class="subtitle" text-anchor="start">Университетская информационная система · результат анализа Python-классов</text>
+<polyline class="edge" points="510,171 620,171"  marker-end="url(#associate)"/>
+<polyline class="edge" points="510,340 564,340 564,420 620,420"  marker-end="url(#associate)"/>
+<polyline class="edge" points="410,381 410,721 117,721 117,770"  marker-end="url(#associate)"/>
+<polyline class="edge" points="45,330 24,330 24,947 1185,947 1185,921"  marker-end="url(#associate)"/>
+<polyline class="edge" points="910,173 1040,173"  marker-end="url(#associate)"/>
+<polyline class="edge" points="764,286 764,380"  marker-end="url(#associate)"/>
+<polyline class="edge" points="230,555 230,540 694,540 694,531"  marker-end="url(#inherit)"/>
+<polyline class="edge" points="802,555 802,531"  marker-end="url(#inherit)"/>
+<polyline class="edge" points="910,593 974,593 974,231 1040,231"  marker-end="url(#associate)"/>
+<polyline class="edge" points="1040,623 910,623"  marker-end="url(#inherit)"/>
+<polyline class="edge" points="1175,668 1175,770"  marker-end="url(#associate)"/>
+<polyline class="edge" points="375,808 620,808"  marker-end="url(#associate)"/>
+<polyline class="edge" points="765,770 765,687"  marker-end="url(#associate)"/>
+<rect class="box" x="45" y="135" width="465" height="246" rx="6"/>
+<path class="head" d="M46 171 V142 Q46 136 52 136 H503 Q509 136 509 142 V171 Z"/>
+<text x="277.5" y="159" class="name" text-anchor="middle">University</text>
+<path class="separator" d="M45 172 h465"/>
+<text x="59" y="192" class="member" text-anchor="start">faculties : Faculty [*]</text>
+<text x="59" y="211" class="member" text-anchor="start">employees : Employee [*]</text>
+<text x="59" y="230" class="member" text-anchor="start">projects : Project [*]</text>
+<text x="59" y="249" class="member" text-anchor="start">courses : Course [*]</text>
+<path class="separator" d="M45 259 h465"/>
+<text x="59" y="280" class="member" text-anchor="start">employee_count() : Integer</text>
+<text x="59" y="299" class="member" text-anchor="start">appoint_dean(Faculty, Employee) : Void</text>
+<text x="59" y="318" class="member" text-anchor="start">attach_researcher(Researcher, Department) : Void</text>
+<text x="59" y="337" class="member" text-anchor="start">record_participation(Researcher, Project, Integer) : Participation</text>
+<text x="59" y="356" class="member" text-anchor="start">assign_course(Lecturer, Course) : Void</text>
+<rect class="box" x="620" y="135" width="290" height="151" rx="6"/>
+<path class="head" d="M621 171 V142 Q621 136 627 136 H903 Q909 136 909 142 V171 Z"/>
+<text x="765.0" y="159" class="name" text-anchor="middle">Faculty</text>
+<path class="separator" d="M620 172 h290"/>
+<text x="634" y="192" class="member" text-anchor="start">name : String</text>
+<text x="634" y="211" class="member" text-anchor="start">departments : Department [*]</text>
+<text x="634" y="230" class="member" text-anchor="start">dean : Employee</text>
+<path class="separator" d="M620 240 h290"/>
+<rect class="box" x="1040" y="135" width="270" height="132" rx="6"/>
+<path class="head" d="M1041 171 V142 Q1041 136 1047 136 H1303 Q1309 136 1309 142 V171 Z"/>
+<text x="1175.0" y="159" class="name" text-anchor="middle">Department</text>
+<path class="separator" d="M1040 172 h270"/>
+<text x="1054" y="192" class="member" text-anchor="start">name : String</text>
+<text x="1054" y="211" class="member" text-anchor="start">address : String</text>
+<path class="separator" d="M1040 221 h270"/>
+<rect class="box" x="620" y="380" width="290" height="151" rx="6"/>
+<path class="head" d="M621 416 V387 Q621 381 627 381 H903 Q909 381 909 387 V416 Z"/>
+<text x="765.0" y="404" class="name" text-anchor="middle">Employee</text>
+<path class="separator" d="M620 417 h290"/>
+<text x="634" y="437" class="member" text-anchor="start">social_code : String</text>
+<text x="634" y="456" class="member" text-anchor="start">name : String</text>
+<text x="634" y="475" class="member" text-anchor="start">email : String</text>
+<path class="separator" d="M620 485 h290"/>
+<rect class="box" x="45" y="555" width="335" height="113" rx="6"/>
+<path class="head" d="M46 591 V562 Q46 556 52 556 H373 Q379 556 379 562 V591 Z"/>
+<text x="212.5" y="579" class="name" text-anchor="middle">AdministrativeEmployee</text>
+<path class="separator" d="M45 592 h335"/>
+<path class="separator" d="M45 622 h335"/>
+<rect class="box" x="620" y="555" width="290" height="132" rx="6"/>
+<path class="head" d="M621 591 V562 Q621 556 627 556 H903 Q909 556 909 562 V591 Z"/>
+<text x="765.0" y="579" class="name" text-anchor="middle">Researcher</text>
+<path class="separator" d="M620 592 h290"/>
+<text x="634" y="612" class="member" text-anchor="start">field : String</text>
+<text x="634" y="631" class="member" text-anchor="start">departments : Department [*]</text>
+<path class="separator" d="M620 641 h290"/>
+<rect class="box" x="1040" y="555" width="270" height="113" rx="6"/>
+<path class="head" d="M1041 591 V562 Q1041 556 1047 556 H1303 Q1309 556 1309 562 V591 Z"/>
+<text x="1175.0" y="579" class="name" text-anchor="middle">Lecturer</text>
+<path class="separator" d="M1040 592 h270"/>
+<text x="1054" y="612" class="member" text-anchor="start">courses : Course [*]</text>
+<path class="separator" d="M1040 622 h270"/>
+<rect class="box" x="45" y="770" width="330" height="170" rx="6"/>
+<path class="head" d="M46 806 V777 Q46 771 52 771 H368 Q374 771 374 777 V806 Z"/>
+<text x="210.0" y="794" class="name" text-anchor="middle">Project</text>
+<path class="separator" d="M45 807 h330"/>
+<text x="59" y="827" class="member" text-anchor="start">name : String</text>
+<text x="59" y="846" class="member" text-anchor="start">start_date : Date</text>
+<text x="59" y="865" class="member" text-anchor="start">end_date : Date</text>
+<text x="59" y="884" class="member" text-anchor="start">participations : Participation [*]</text>
+<path class="separator" d="M45 894 h330"/>
+<rect class="box" x="620" y="770" width="290" height="132" rx="6"/>
+<path class="head" d="M621 806 V777 Q621 771 627 771 H903 Q909 771 909 777 V806 Z"/>
+<text x="765.0" y="794" class="name" text-anchor="middle">Participation</text>
+<path class="separator" d="M620 807 h290"/>
+<text x="634" y="827" class="member" text-anchor="start">researcher : Researcher</text>
+<text x="634" y="846" class="member" text-anchor="start">hours : Integer</text>
+<path class="separator" d="M620 856 h290"/>
+<rect class="box" x="1040" y="770" width="270" height="151" rx="6"/>
+<path class="head" d="M1041 806 V777 Q1041 771 1047 771 H1303 Q1309 771 1309 777 V806 Z"/>
+<text x="1175.0" y="794" class="name" text-anchor="middle">Course</text>
+<path class="separator" d="M1040 807 h270"/>
+<text x="1054" y="827" class="member" text-anchor="start">id : String</text>
+<text x="1054" y="846" class="member" text-anchor="start">name : String</text>
+<text x="1054" y="865" class="member" text-anchor="start">weekly_hours : Integer</text>
+<path class="separator" d="M1040 875 h270"/>
+<text x="608" y="163" class="card" text-anchor="end">*</text>
+<text x="608" y="412" class="card" text-anchor="end">*</text>
+<text x="125" y="762" class="card" text-anchor="start">*</text>
+<text x="1193" y="938" class="card" text-anchor="start">*</text>
+<text x="1028" y="165" class="card" text-anchor="end">*</text>
+<text x="772" y="372" class="card" text-anchor="start">1</text>
+<text x="1028" y="223" class="card" text-anchor="end">*</text>
+<text x="1183" y="762" class="card" text-anchor="start">*</text>
+<text x="608" y="800" class="card" text-anchor="end">*</text>
+<text x="773" y="704" class="card" text-anchor="start">1</text>
+</svg>
